@@ -1,23 +1,23 @@
-# Hi, I'm Leonardo 👋
+# Leonardo Marchesini
 
-I'm studying AI development and data analysis at ITS Digital Academy in Verona, Italy. Before that I ran my own e-commerce stores, which is where I got interested in what data can tell you.
+AI development and data analysis student at ITS Digital Academy in Verona, Italy. Before this I ran my own online shops for two years, from suppliers to ad campaigns.
 
-**I'm looking for an internship** in AI, data analysis or software development.
+I'm looking for an internship in AI, data analysis or software development.
 
 ## Projects
 
-- **[Chrono-Lens](https://github.com/marchez-z/HACKATON)**: a team hackathon project. Take a photo of a monument in Rome, pick an era, and see it reconstructed from the same angle. Built with Python, Streamlit, Claude and FLUX.1 Depth.
-- **[Roulette table](https://github.com/marchez-z/roulette-table)**: a browser roulette game with a strategy lab that shows why betting systems don't beat the house edge. [Play it](https://marchez-z.github.io/roulette-table/).
-- **[Portfolio site](https://github.com/marchez-z/my-portfolio-site)**: my personal site, in Italian and English. [Visit it](https://www.marchesinileonardo.com).
+**[Chrono-Lens](https://github.com/marchez-z/HACKATON)** · Python, Streamlit, Claude, FLUX.1 Depth  
+Photograph a monument in Rome and see the same view in another era. A team project, built in a two-and-a-half-hour hackathon. It identified all 15 of our test photos correctly.
 
-## What I work with
+**[PC Optimizer](https://github.com/marchez-z/PC-Optimizer)** · C#, WPF, Windows API  
+A Windows 11 app that applies gaming settings, reads each one back to confirm it, and can undo them. In testing.
 
-Python · SQL · Machine learning · JavaScript · HTML/CSS
+**[Roulette table](https://github.com/marchez-z/roulette-table)** · JavaScript, Python  
+A browser game with a simulator that runs betting systems against the house edge. [Play it](https://marchez-z.github.io/roulette-table/).
 
-## Away from the keyboard
+**[Portfolio site](https://github.com/marchez-z/my-portfolio-site)** · HTML, CSS, JavaScript  
+No framework and no build step, in Italian and English. [Visit it](https://www.marchesinileonardo.com).
 
-15+ years of basketball, plus PC hardware and gaming.
+## Contact
 
-## Find me
-
-[Website](https://www.marchesinileonardo.com) · [LinkedIn](https://www.linkedin.com/in/leonardo-marchesini-2a6459319/)
+[LinkedIn](https://www.linkedin.com/in/leonardo-marchesini-2a6459319/) · [marchesinileonardo.com](https://www.marchesinileonardo.com)
