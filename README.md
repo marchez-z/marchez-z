@@ -2,8 +2,6 @@
 
 AI development and data analysis student at ITS Digital Academy in Verona, Italy. Before this I ran my own online shops for two years, from suppliers to ad campaigns.
 
-I'm looking for an internship in AI, data analysis or software development.
-
 ## Projects
 
 **[Chrono-Lens](https://github.com/marchez-z/chrono-lens)** · Python, Streamlit, Claude, FLUX.1 Depth  
